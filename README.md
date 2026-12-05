@@ -1,4 +1,3 @@
-# I'm EJ Supremo
 
 ### BSIT Student • Web Developer 
 
